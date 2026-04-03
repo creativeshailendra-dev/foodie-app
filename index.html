@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Title -->
+    <title>Home - Foodie App</title>
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600
+    &display=swap">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Foodie</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">SignUp</a></li>
+
+                <span id="cart-count">0</span>
+        </div>
+        </ul>
+        <div class="cart">🛒</div>
+        <div class="menu-toggle" onclick="toggleMenu()">❤</div>
+        </div>
+
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container
+        hero-content">
+            <!-- Left Text -->
+            <div class="hero-text">
+                <h1>Welcome to Foodie App 🍔</h1>
+                <p>Order your favorite food anytime, anywhere</p>
+                <a href="#" class="btn">Explore Now</a>
+            </div>
+            <!-- Right Image -->
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="food">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Feature Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Our Services 🍽</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Fast Delivery</h3>
+                    <p>Get your food delivered quickly</p>
+                </div>
+                <div class="card">
+                    <h3>Best Quality</h3>
+                    <p>We serve fresh and hygienic food</p>
+                </div>
+
+                <div class="card">
+                    <h3>24/7 Service</h3>
+                    <p>Order anytime, anywhere</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2>categories 🍔</h2>
+            <div class="category-container">
+                <div class="category" onclick="filterFood('all')">All</div>
+                <div class="category" onclick="filterFood('burger')">🍔Burger</div>
+                <div class="category" onclick="filterFood('pizza')">🍕 Pizza</div>
+                <div class="category" onclick="filterFood('cake')">🍰 Cake</div>
+                <div class="category" onclick="filterFood('drink')">🍾 Drinks</div>
+
+            </div>
+        </div>
+    </section>
+    <section class="foods">
+        <div class="container">
+            <h2>Popular Foods 🔥</h2>
+            <div class="food-container">
+                <div class="food-card" data-category="burger">
+                    <img src="assets/images/burger.png" alt="">
+                    <h3>Burger</h3>
+                    <p>रू120</p>
+                    <button onclick="addToCart('Burger')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="pizza">
+                    <img src="assets/images/pizza0.avif" alt="">
+                    <h3>Pizza</h3>
+                    <p>रू250</p>
+                    <button onclick="addToCart('Pizza')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="cake">
+                    <img src="assets/images/cake.png" alt="">
+                    <h3>Cake</h3>
+                    <p>रू300</p>
+                    <button onclick="addToCart('Cake')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="drink">
+                    <img src="assets/images/drink.png" alt="">
+                    <h3>Drinks</h3>
+                    <p>रू229</p>
+                    <button onclick="addToCart('Drink')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="choclate">
+                    <img src="assets/images/choclate.avif" alt="">
+                    <h3>Chocolate</h3>
+                    <p>रू500</p>
+                    <button onclick="addToCart('Chocolate')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="sprite">
+                    <img src="assets/images/sprite.avif" alt="">
+                    <h3>Sprite</h3>
+                    <p>रू129</p>
+                    <button onclick="addToCart('Sprite')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="samosha">
+                    <img src="assets/images/samosha.avif" alt="">
+                    <h3>Samosha</h3>
+                    <p>रू55</p>
+                    <button onclick="addToCart('Samosha')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="sweet">
+                    <img src="assets/images/sweet.avif" alt="">
+                    <h3>Sweets</h3>
+                    <p>रू129</p>
+                    <button onclick="addToCart('Sweet')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="half-fry">
+                    <img src="assets/images/off-fry.avif" alt="">
+                    <h3>Half Fry Omalate</h3>
+                    <p>रू99</p>
+                    <button onclick="addToCart('Half')">Add to Cart</button>
+                </div>
+                <div class="food-card" data-category="french-fries">
+                    <img src="assets/images/french-fries.avif" alt="">
+                    <h3>French Fry</h3>
+                    <p>रू70</p>
+                    <button onclick="addToCart('french-fries')">Add to Cart</button>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p>🚀 Dev Day 3 Completed - Foodie App</p>
+            <p>Designed & Developed by Shailendra 💻🔥</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
